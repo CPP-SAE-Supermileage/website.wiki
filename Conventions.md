@@ -34,7 +34,7 @@ To ensure consistency across the site and codebase, please be sure to adhere to 
 
    Ex. `button { height: 2em; }`
 
- - All slideshow images should be of 16:9 aspect ratio and look good at a width of 1920px
+ - All slideshow images should be of 2.5:1 aspect ratio and look good at a width of 1920px
 
 ## Images
  - Images should be named with CamelCase and should be saved as png, jpg, or svg
